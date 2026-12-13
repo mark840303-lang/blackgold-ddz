@@ -1,0 +1,1 @@
+{"name":"blackgold-ddz","version":"1.0.0","private":true,"type":"module","scripts":{"start":"node server.mjs","test":"node --test rules.test.mjs"},"engines":{"node":">=20"}}
